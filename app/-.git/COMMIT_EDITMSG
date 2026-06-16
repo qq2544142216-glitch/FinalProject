@@ -1,5 +1,0 @@
-Upgrade to Expo SDK 54 and fix API network errors.
-
-Migrate dependencies to SDK 54, regenerate native projects, auto-detect API base URL, and remove deprecated expo-av usage.
-
-Co-authored-by: Cursor <cursoragent@cursor.com>
