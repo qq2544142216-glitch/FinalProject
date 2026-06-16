@@ -1,0 +1,1 @@
+java -jar ./Tarot_Backend-1.0.1.jar

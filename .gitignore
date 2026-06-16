@@ -1,0 +1,123 @@
+# ============================================
+# 全局 Git Ignore — 塔罗牌占卜系统
+# 工作区包含：Tarot_Backend (Spring Boot) + app (React Native/Expo) + webapp (React+Vite)
+# ============================================
+
+# ====================
+# IDE & Editor
+# ====================
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.tmp
+
+# ====================
+# Java / Maven / Gradle (Tarot_Backend)
+# ====================
+*.class
+*.jar
+*.war
+*.ear
+*.log
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.settings/
+.project
+.classpath
+.springBeans
+.factorypath
+
+# ====================
+# Node.js / JavaScript / TypeScript (app & webapp)
+# ====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+package-lock.json
+
+# ====================
+# React Native / Expo (app/)
+# ====================
+.expo/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+.expo-shared/
+
+# iOS (app/ios/)
+ios/Pods/
+ios/build/
+*.xcworkspace
+*.xcuserdata
+
+# Android (app/android/)
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+*.apk
+*.aab
+
+# ====================
+# Vite / Web (webapp/)
+# ====================
+dist/
+dist-ssr/
+.vite/
+
+# ====================
+# Environment & Secrets
+# ====================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+secrets/
+
+# ====================
+# OS generated files
+# ====================
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# ====================
+# Misc
+# ====================
+*.bak
+*.cache
+*.pid
+*.seed
+*.pid.lock
+coverage/
+.nyc_output/
+*.tsbuildinfo
+.next/
+.nuxt/
+.sass-cache/
+.eslintcache
+
+
+# pdf
+*.pdf

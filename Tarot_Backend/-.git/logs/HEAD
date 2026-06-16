@@ -1,0 +1,13 @@
+0000000000000000000000000000000000000000 e33b732ab6e0715bd3c92c804d2ad973716b9540 Ad1vnce <ad1vnce@outlook.com> 1761613811 +0800	commit (initial): 初始化
+e33b732ab6e0715bd3c92c804d2ad973716b9540 eff7de639d8f8ebe0c5a5076a6f2d82a01a28a3b Ad1vnce <ad1vnce@outlook.com> 1761617508 +0800	commit: 修复jwt
+eff7de639d8f8ebe0c5a5076a6f2d82a01a28a3b f9cd8aae09b01492a41525168d9fe9289a5acdae Ad1vnce <ad1vnce@outlook.com> 1761618219 +0800	commit: 完成查询用户状态
+f9cd8aae09b01492a41525168d9fe9289a5acdae 8048364ead7a33bd5941797a658fdb5932e5bc65 Ad1vnce <ad1vnce@outlook.com> 1761621558 +0800	commit: 完成普通抽卡api
+8048364ead7a33bd5941797a658fdb5932e5bc65 89411502111d4957ba5751e16b22afdfb5eb8389 Ad1vnce <ad1vnce@outlook.com> 1761632517 +0800	commit: 完成日记api
+89411502111d4957ba5751e16b22afdfb5eb8389 3af806ae27c5ab6a7db1a57a2616c350f555275e Ad1vnce <ad1vnce@outlook.com> 1761634810 +0800	commit: 完成日记分页查询api
+3af806ae27c5ab6a7db1a57a2616c350f555275e 0be34e14909a8fe2c98ca2188654842405d23598 Ad1vnce <ad1vnce@outlook.com> 1761819234 +0800	commit: 完成匿名帖子相关api
+0be34e14909a8fe2c98ca2188654842405d23598 3c054c3aa86f93c8e933c75089d6bad89628cc2d Ad1vnce <ad1vnce@outlook.com> 1761902198 +0800	commit: 完成套餐获取和模拟支付部分
+3c054c3aa86f93c8e933c75089d6bad89628cc2d 240d829c4c62e93d3ab40aa5bcdf8647a1f6bc39 Ad1vnce <ad1vnce@outlook.com> 1761970137 +0800	commit: 更新数据插入
+240d829c4c62e93d3ab40aa5bcdf8647a1f6bc39 9c69fa426fd3b848cd3229234f44fc1c1c7fa572 Ad1vnce <ad1vnce@outlook.com> 1761974384 +0800	commit: 完成ai加权请求部分
+9c69fa426fd3b848cd3229234f44fc1c1c7fa572 37036f03c43e1531e06eda242796e2492c106cf2 Ad1vnce <ad1vnce@outlook.com> 1761975507 +0800	commit: 优化ai加权请求，从数据库里获取牌库提升准确性
+37036f03c43e1531e06eda242796e2492c106cf2 3490a83b698fa33d661c90045272dd1b6a1199af Ad1vnce <ad1vnce@outlook.com> 1764662978 +0800	commit: refactor(core): 优化代码结构并更新系统设计文档
+3490a83b698fa33d661c90045272dd1b6a1199af b5c76adbe4fc5d0395f47c1f2f58fdbb044e1eca phy <2544142216@qq.com> 1781114280 +0800	commit: Update diary, tarot, recharge services and JWT filter.
